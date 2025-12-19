@@ -1,0 +1,64 @@
+/* Paleta de Colores Personalizada */
+:root {
+    /* Paleta Verde ESPE */
+    --color-primary-50: #f1f8f4;
+    --color-primary-100: #ddeee2;
+    --color-primary-200: #bdddc9;
+    --color-primary-300: #92c3a8;
+    --color-primary-400: #63a482;
+    --color-primary-500: #428765;
+    --color-primary-600: #306b50;
+    --color-primary-700: #24513d;
+    --color-primary-800: #204535;
+    --color-primary-900: #1b392c;
+    --color-primary-950: #0e2019;
+    
+    /* Colores principales del sistema */
+    --bs-primary: #428765;
+    --bs-primary-rgb: 66, 135, 101;
+    --bs-success: #63a482;
+    --bs-info: #92c3a8;
+    --bs-warning: #bdddc9;
+    --bs-danger: #dc3545;
+}
+
+/* Override Bootstrap primary colors */
+.btn-primary {
+    background-color: var(--color-primary-500);
+    border-color: var(--color-primary-500);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-600);
+    border-color: var(--color-primary-600);
+}
+
+.bg-primary {
+    background-color: var(--color-primary-500) !important;
+}
+
+.text-primary {
+    color: var(--color-primary-500) !important;
+}
+
+.border-primary {
+    border-color: var(--color-primary-500) !important;
+}
+
+.badge.bg-success {
+    background-color: var(--color-primary-400) !important;
+}
+
+.btn-success {
+    background-color: var(--color-primary-400);
+    border-color: var(--color-primary-400);
+}
+
+.btn-success:hover {
+    background-color: var(--color-primary-500);
+    border-color: var(--color-primary-500);
+}
+
+.navbar-dark {
+    background-color: var(--color-primary-700) !important;
+}
